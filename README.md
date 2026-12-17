@@ -97,6 +97,7 @@ Public corpora used to benchmark pitch trackers, voice baselines, speaker models
 - [VoxCeleb](https://www.robots.ox.ac.uk/~vgg/data/voxceleb/) - Large-scale audio-visual speaker recognition datasets from Oxford's Visual Geometry Group.
 - [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D) - Crowd-sourced emotional multimodal dataset of 7,442 spoken clips from 91 actors across six emotions and four intensity levels.
 - [CMU Pronouncing Dictionary](https://github.com/cmusphinx/cmudict) - Open-source North American English pronunciation dictionary mapping over 134,000 words to phonemes and lexical stress.
+- [Conversational Pitch Norms](https://github.com/TaroSchenker/conversational-pitch-norms) - CC BY 4.0 JSON and CSV tables of adult conversational F0 bands, vocal-register intervals, speaking-rate benchmarks (WPM and syllables per second) and Web Audio pitch-tracking constants, each sourced to a DOI or ISBN, from [ShortConvos](https://shortconvos.com/methodology).
 
 ## Reference Literature, Courses and Vocal Health
 
